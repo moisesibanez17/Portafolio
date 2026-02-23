@@ -3,8 +3,16 @@ import React from "react";
 
 const experience = [
     {
-        date_es: "Septiembre 2025 — Presente",
-        date_en: "September 2025 — Present",
+        date_es: "Febrero 2026 — Presente",
+        date_en: "February 2026 — Present",
+        company: "Global Gas",
+        desc_es: "Ingeniero en automatización, desarrollo e implementación de sistemas automatizados para optimización de procesos.",
+        desc_en: "Automation Engineer, development and implementation of automated systems for process optimization.",
+        tags: ["Automatización", "Optimización", "Sistemas"]
+    },
+    {
+        date_es: "Septiembre 2025 — Enero 2026",
+        date_en: "September 2025 — January 2026",
         company: "Grupo ABG",
         desc_es: "Desarrollo de scripts avanzados de automatización Nivel 2 y gestión de infraestructura en Azure.",
         desc_en: "Development of advanced Level 2 automation scripts and Azure infrastructure management.",
