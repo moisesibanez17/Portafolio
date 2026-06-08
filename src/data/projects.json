@@ -79,18 +79,18 @@
     },
     {
         "id": 6,
-        "title_es": "VenueTickets",
-        "title_en": "VenueTickets",
-        "desc_es": "Plataforma para la venta de boletos para eventos, conciertos, etc.",
-        "desc_en": "Platform for selling tickets to events, concerts, and more.",
-        "image": "/images/venue.png",
+        "title_es": "Oferta Academica UDG",
+        "title_en": "Academic Offer UDG",
+        "desc_es": "Plataforma con información de la oferta academica de la Universidad de Guadalajara",
+        "desc_en": "Platform providing information about the academic offer of the University of Guadalajara",
+        "image": "/images/oferta.png",
         "tags": [
-            "SQL",
-            "Node.js",
-            "Stripe",
-            "Express"
+            "Python",
+            "Pandas",
+            "Flask",
+            "BeautifulSoup"
         ],
-        "demo": "https://venuetickets-405c628a83c4.herokuapp.com/",
-        "code": "https://github.com/moisesibanez17/venue"
+        "demo": "https://oferta.diferente.page/",
+        "code": "https://github.com/moisesibanez17/Visualizador-de-Oferta-SIIAU"
     }
 ]
