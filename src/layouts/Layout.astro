@@ -4,37 +4,53 @@ import "../styles/global.css";
 interface Props {
   title: string;
   description?: string;
+  lang?: "es" | "en";
 }
 
 const {
   title,
-  description = "Portafolio de Moisés Ibáñez - Ingeniero en Computación y Desarrollador",
+  description = "Moisés Ibáñez | Soluciones de Diseño y Desarrollo Web",
+  lang = "es",
 } = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site || "https://portafolio.moisesibanez.me");
 ---
 
 <!doctype html>
-<html lang="es" class="scroll-smooth">
+<html lang={lang} class="scroll-smooth dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="color-scheme" content="dark" />
+
+    <!-- Open Graph / Redes Sociales -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="https://portafolio.moisesibanez.me/images/joyeria_josefina.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content="https://portafolio.moisesibanez.me/images/joyeria_josefina.png" />
+
+    <!-- Preconnect para Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    />
-    <link rel="icon" type="image/png" href="/images/icon.png" />
+
+    <link rel="icon" type="image/png" href="/icon.png" />
   </head>
-  <body>
+  <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-zinc-800 selection:text-white">
     <slot />
-    <script>
-      // Global state for language
-      const savedLang = localStorage.getItem("language") || "es";
-      document.documentElement.lang = savedLang;
-    </script>
   </body>
 </html>

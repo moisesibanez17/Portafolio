@@ -1,7 +1,12 @@
 ---
-const { lang } = Astro.props;
+interface Props {
+  lang?: "es" | "en";
+  mode?: "dev" | "clients";
+}
 
-const navItems = {
+const { lang = "es", mode = "clients" } = Astro.props;
+
+const devNavItems = {
   es: [
     { name: "Inicio", href: "#inicio" },
     { name: "Sobre mí", href: "#sobre-mi" },
@@ -18,56 +23,101 @@ const navItems = {
   ],
 };
 
-const items = navItems[lang] || navItems.es;
+const clientNavItems = {
+  es: [
+    { name: "Inicio", href: "#inicio" },
+    { name: "Proyectos", href: "#disenos" },
+    { name: "Servicios", href: "#servicios" },
+    { name: "Metodología", href: "#proceso" },
+    { name: "Contacto", href: "#contacto" },
+  ],
+  en: [
+    { name: "Home", href: "#inicio" },
+    { name: "Projects", href: "#disenos" },
+    { name: "Services", href: "#servicios" },
+    { name: "Methodology", href: "#proceso" },
+    { name: "Contact", href: "#contacto" },
+  ],
+};
+
+const items = mode === "dev" ? (devNavItems[lang] || devNavItems.es) : (clientNavItems[lang] || clientNavItems.es);
+
+const homeHref = mode === "dev" ? (lang === "es" ? "/dev" : "/en/dev") : (lang === "es" ? "/" : "/en");
+
+const langSwitchHref = mode === "dev" 
+  ? (lang === "es" ? "/en/dev" : "/dev") 
+  : (lang === "es" ? "/en" : "/");
 ---
 
 <header
   id="main-header"
-  class="fixed top-0 left-0 right-0 z-50 flex justify-center p-4 transition-all duration-300"
+  class="fixed top-0 left-0 right-0 z-50 flex justify-center p-3 md:p-4 transition-all duration-300"
 >
   <nav
     id="nav-container"
-    class="flex items-center justify-between md:justify-start gap-4 md:gap-6 px-4 md:px-6 py-3 bg-slate-900/60 backdrop-blur-md border border-slate-800 rounded-full shadow-2xl transition-all duration-300 w-full max-w-4xl"
+    class="flex items-center justify-between gap-4 md:gap-8 px-5 md:px-7 py-3 bg-zinc-900/80 backdrop-blur-md border border-zinc-800/90 rounded-full shadow-lg transition-all duration-300 w-full max-w-5xl"
   >
-    <div class="flex items-center gap-2 pr-4 border-r border-slate-800">
-      <img src="/icon.png" alt="logo" class="w-8 h-8 rounded-full" />
-    </div>
+    <!-- Logo & Nombre -->
+    <a href={homeHref} class="flex items-center gap-3 group focus:outline-none" aria-label="Inicio">
+      <div class="relative w-8 h-8 rounded-full overflow-hidden border border-zinc-700 group-hover:border-zinc-500 transition-colors">
+        <img src="/icon.png" alt="Moisés Ibáñez" class="w-full h-full object-cover" />
+      </div>
+      <div class="flex flex-col">
+        <span class="font-semibold text-sm tracking-tight text-zinc-100 group-hover:text-white transition-colors">
+          Moisés Ibáñez
+        </span>
+        <span class="text-[10px] text-zinc-400 font-normal leading-none hidden sm:block">
+          {mode === "dev" ? "Desarrollo de Software" : "Diseño & Desarrollo Web"}
+        </span>
+      </div>
+    </a>
 
-    <!-- Desktop Links -->
-    <ul class="hidden md:flex gap-6">
+    <!-- Enlaces de navegación desktop -->
+    <ul class="hidden md:flex items-center gap-7 ml-auto">
       {
-        navItems[lang].map((item) => (
+        items.map((item) => (
           <li>
             <a
               href={item.href}
-              class="nav-link text-sm font-medium text-slate-300 hover:text-emerald-400 transition-colors relative group"
+              class="nav-link text-xs uppercase tracking-wider font-medium text-zinc-400 hover:text-zinc-100 transition-colors relative group py-1"
             >
               {item.name}
-              <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-emerald-500 transition-all duration-300 group-hover:w-full" />
+              <span class="absolute -bottom-0.5 left-0 w-0 h-0.5 bg-zinc-200 transition-all duration-300 group-hover:w-full rounded-full" />
             </a>
           </li>
         ))
       }
     </ul>
 
-    <div class="flex items-center gap-3 ml-auto">
+    <!-- Controles -->
+    <div class="flex items-center gap-3 ml-auto md:ml-0">
+      <!-- Selector de idioma -->
       <a
-        href={lang === "es" ? "/en" : "/"}
-        class="text-xs font-bold px-2 py-1 bg-slate-800 hover:bg-emerald-500/20 hover:text-emerald-400 rounded transition-all border border-slate-700"
+        href={langSwitchHref}
+        class="text-xs font-medium px-3 py-1.5 bg-zinc-800/80 hover:bg-zinc-700 text-zinc-300 hover:text-white rounded-full transition-all border border-zinc-700/80 focus:outline-none"
+        aria-label="Cambiar idioma"
       >
         {lang === "es" ? "EN" : "ES"}
       </a>
 
-      <!-- Mobile Menu Button -->
+      <!-- Botón CTA -->
+      <a
+        href="#contacto"
+        class="hidden sm:inline-flex items-center text-xs font-semibold px-4 py-2 rounded-full bg-white hover:bg-zinc-200 text-zinc-950 transition-all shadow-sm active:scale-95"
+      >
+        <span>{lang === "es" ? "Cotizar" : "Get a Quote"}</span>
+      </a>
+
+      <!-- Botón Mobile Menu -->
       <button
         id="mobile-menu-button"
-        class="md:hidden p-2 text-slate-300 hover:text-emerald-400 focus:outline-none"
-        aria-label="Toggle Menu"
+        class="md:hidden p-1.5 text-zinc-400 hover:text-white focus:outline-none rounded-lg"
+        aria-label="Abrir menú de navegación"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
+          width="22"
+          height="22"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -83,19 +133,20 @@ const items = navItems[lang] || navItems.es;
     </div>
   </nav>
 
-  <!-- Mobile Overlay Menu -->
+  <!-- Menú móvil -->
   <div
     id="mobile-menu"
-    class="fixed inset-0 bg-slate-950/95 backdrop-blur-xl z-[60] flex flex-col items-center justify-center gap-8 translate-x-full transition-transform duration-300 md:hidden"
+    class="fixed inset-0 bg-zinc-950/98 backdrop-blur-2xl z-[60] flex flex-col items-center justify-center gap-6 translate-x-full transition-transform duration-300 md:hidden px-6"
   >
     <button
       id="close-menu-button"
-      class="absolute top-6 right-6 p-2 text-slate-300 hover:text-emerald-400"
+      class="absolute top-6 right-6 p-2 text-zinc-400 hover:text-white"
+      aria-label="Cerrar menú"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"
-        width="32"
-        height="32"
+        width="28"
+        height="28"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
@@ -108,13 +159,21 @@ const items = navItems[lang] || navItems.es;
       </svg>
     </button>
 
-    <ul class="flex flex-col items-center gap-8">
+    <div class="flex flex-col items-center gap-2 mb-4">
+      <img src="/icon.png" alt="Moisés Ibáñez" class="w-14 h-14 rounded-full border border-zinc-700" />
+      <span class="text-lg font-bold text-white">Moisés Ibáñez</span>
+      <span class="text-xs text-zinc-400">
+        {mode === "dev" ? "Desarrollo de Software" : "Diseño & Desarrollo Web"}
+      </span>
+    </div>
+
+    <ul class="flex flex-col items-center gap-5 w-full">
       {
-        navItems[lang].map((item) => (
-          <li>
+        items.map((item) => (
+          <li class="w-full text-center">
             <a
               href={item.href}
-              class="mobile-nav-link text-2xl font-bold text-slate-300 hover:text-emerald-400 transition-all active:scale-95"
+              class="mobile-nav-link block py-2 text-lg font-medium text-zinc-300 hover:text-white transition-colors"
             >
               {item.name}
             </a>
@@ -122,6 +181,25 @@ const items = navItems[lang] || navItems.es;
         ))
       }
     </ul>
+
+    <div class="w-full max-w-xs h-px bg-zinc-800 my-2"></div>
+
+    <div class="flex items-center justify-between w-full max-w-xs px-2">
+      <span class="text-xs text-zinc-400">{lang === "es" ? "Idioma" : "Language"}:</span>
+      <a
+        href={langSwitchHref}
+        class="text-xs font-medium px-3 py-1.5 bg-zinc-900 text-zinc-200 border border-zinc-800 rounded-full"
+      >
+        {lang === "es" ? "English (EN)" : "Español (ES)"}
+      </a>
+    </div>
+
+    <a
+      href="#contacto"
+      class="mobile-nav-link w-full max-w-xs text-center py-3 rounded-full bg-white text-zinc-950 font-semibold text-sm mt-2"
+    >
+      {lang === "es" ? "Solicitar cotización" : "Get a Quote"}
+    </a>
   </div>
 </header>
 
@@ -133,7 +211,7 @@ const items = navItems[lang] || navItems.es;
   const mobileMenu = document.getElementById("mobile-menu");
   const mobileLinks = document.querySelectorAll(".mobile-nav-link");
 
-  const toggleMenu = (show) => {
+  const toggleMenu = (show: boolean) => {
     if (show) {
       mobileMenu?.classList.remove("translate-x-full");
       document.body.style.overflow = "hidden";
@@ -151,14 +229,14 @@ const items = navItems[lang] || navItems.es;
   });
 
   window.addEventListener("scroll", () => {
-    if (window.scrollY > 50) {
+    if (window.scrollY > 30) {
       header?.classList.add("p-2");
-      navContainer?.classList.add("bg-slate-950/80", "py-2");
-      navContainer?.classList.remove("bg-slate-900/60", "py-3");
+      navContainer?.classList.add("bg-zinc-950/90", "py-2.5");
+      navContainer?.classList.remove("bg-zinc-900/80", "py-3");
     } else {
       header?.classList.remove("p-2");
-      navContainer?.classList.remove("bg-slate-950/80", "py-2");
-      navContainer?.classList.add("bg-slate-900/60", "py-3");
+      navContainer?.classList.remove("bg-zinc-950/90", "py-2.5");
+      navContainer?.classList.add("bg-zinc-900/80", "py-3");
     }
   });
 </script>

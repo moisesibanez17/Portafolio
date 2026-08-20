@@ -1,0 +1,176 @@
+[
+  {
+    "id": "joyeria-josefina",
+    "category": "ecommerce",
+    "category_name_es": "Alta Joyería / Catálogo de Lujo",
+    "category_name_en": "Fine Jewelry / Luxury Catalog",
+    "title_es": "Joyería Josefina - Alta Joyería & Piezas Exclusivas",
+    "title_en": "Joyería Josefina - Fine Jewelry & Exclusive Pieces",
+    "desc_es": "Diseño web editorial y refinado con catálogo digital de piezas exclusivas, narrativa de marca y experiencia inmersiva para clientes de alta gama.",
+    "desc_en": "Editorial and refined web design featuring a digital catalog of exclusive pieces, brand storytelling, and an immersive luxury customer experience.",
+    "image": "/images/joyeria_josefina.png",
+    "badge_es": "Alta Joyería",
+    "badge_en": "Fine Jewelry",
+    "features_es": [
+      "Diseño editorial con tipografía premium",
+      "Catálogo interactivo de colecciones",
+      "Presentación inmersiva de piezas y gemas",
+      "Optimizado para compras y consultas VIP"
+    ],
+    "features_en": [
+      "Editorial layout with premium typography",
+      "Interactive collection catalog",
+      "Immersive showcase of gems and fine jewelry",
+      "Optimized for VIP inquiries and purchases"
+    ],
+    "tags": ["Alta Joyería", "Catálogo Digital", "Diseño Editorial", "Identidad de Lujo"],
+    "demo": "https://moisesibanez17.github.io/JoyeriaJosefina/src/pages/index.html",
+    "color": "from-stone-900/30 to-amber-900/20",
+    "accentColor": "#13383a"
+  },
+  {
+    "id": "intemporal",
+    "category": "corporate",
+    "category_name_es": "Diseño & Asesoría / Interiorismo",
+    "category_name_en": "Design & Consulting / Plant Studio",
+    "title_es": "Intemporal - Curaduría Botánica & Asesoría",
+    "title_en": "Intemporal - Botanical Curation & Design",
+    "desc_es": "Sitio web para estudio de diseño biofílico y asesoría botánica con catálogo de plantas de autor, servicios personalizados y estética minimalista.",
+    "desc_en": "Website for a biophilic design studio and botanical consultancy with signature plant catalog, tailored advisory, and minimalist aesthetic.",
+    "image": "/images/intemporal.jpg",
+    "badge_es": "Estudio Botánico",
+    "badge_en": "Botanical Studio",
+    "features_es": [
+      "Estética minimalista y diseño biofílico",
+      "Catálogo de especies y cuidados botánicos",
+      "Agendamiento y cotización de asesorías",
+      "Carga ultrarrápida y navegación intuitiva"
+    ],
+    "features_en": [
+      "Minimalist biophilic design aesthetic",
+      "Botanical species and care catalog",
+      "Consultation booking & quotation flow",
+      "Lightning-fast load speed and intuitive UX"
+    ],
+    "tags": ["Curaduría Botánica", "Interiorismo", "Catálogo de Plantas", "Minimalista"],
+    "demo": "https://moisesibanez17.github.io/intemporal/",
+    "color": "from-stone-900/30 to-zinc-800/20",
+    "accentColor": "#18241a"
+  },
+  {
+    "id": "trecnauhcampa",
+    "category": "corporate",
+    "category_name_es": "Consultoría & Alta Dirección",
+    "category_name_en": "Executive Consulting & Advisory",
+    "title_es": "Trecnauh Campa - Catálogo de Servicios & Consultoría",
+    "title_en": "Trecnauh Campa - Services Catalog & Consulting",
+    "desc_es": "Sitio web profesional para firma de consultoría organizacional y alta dirección, con presentación de metodología, reserva de citas y publicaciones.",
+    "desc_en": "Corporate web platform for an executive consulting and organizational psychology firm, featuring proprietary methodology, booking, and publications.",
+    "image": "/images/trecnauhcampa.png",
+    "badge_es": "Consultoría",
+    "badge_en": "Consulting",
+    "features_es": [
+      "Presentación de metodología y servicios",
+      "Sistema de reserva y agendamiento directo",
+      "Catálogo de libros y publicaciones",
+      "Diseño corporativo formal y sobrio"
+    ],
+    "features_en": [
+      "Methodology and service breakdown",
+      "Direct consultation booking & scheduling",
+      "Books and publications showcase",
+      "Formal and refined corporate layout"
+    ],
+    "tags": ["Consultoría", "Alta Dirección", "Agendamiento", "Corporativo"],
+    "demo": "https://www.trecnauhcampa.com/",
+    "color": "from-zinc-900/40 to-slate-900/30",
+    "accentColor": "#27272a"
+  },
+  {
+    "id": "bienvenida-diferente",
+    "category": "landing",
+    "category_name_es": "Landing Page / Eventos",
+    "category_name_en": "Landing Page / Events",
+    "title_es": "Bienvenida Diferente - Portal de Eventos y Boletos",
+    "title_en": "Bienvenida Diferente - Event & Ticketing Portal",
+    "desc_es": "Página de alto impacto visual y conversión diseñada para la promoción de eventos y venta de tickets con pasarela de Mercado Pago.",
+    "desc_en": "High-impact conversion landing page tailored for event promotion and digital ticket sales with instant payment processing.",
+    "image": "/images/bienvenida.png",
+    "badge_es": "Alta Conversión",
+    "badge_en": "High Conversion",
+    "features_es": [
+      "Diseño moderno estilo Dark Mode",
+      "Integración de pagos en línea",
+      "Generación de comprobantes y tickets",
+      "Carga instantánea y navegación fluida"
+    ],
+    "features_en": [
+      "Modern sleek Dark Mode design",
+      "Instant online payment integration",
+      "Automated ticket verification",
+      "Fast load times & smooth navigation"
+    ],
+    "tags": ["Landing Page", "Venta de Entradas", "Mercado Pago", "Dark Aesthetic"],
+    "demo": "https://bienvenida.diferente.page/",
+    "color": "from-zinc-900/30 to-zinc-800/20",
+    "accentColor": "#3f3f46"
+  },
+  {
+    "id": "planificador-udg",
+    "category": "platform",
+    "category_name_es": "Aplicación Web / Plataforma",
+    "category_name_en": "Web App / Platform",
+    "title_es": "Planificador UDG - Plataforma de Servicios y Horarios",
+    "title_en": "Planner UDG - Service & Scheduling Platform",
+    "desc_es": "Plataforma web dinámica con herramientas interactivas, base de datos en tiempo real, buscador inteligente y sistema de opiniones.",
+    "desc_en": "Dynamic web platform with interactive tools, real-time database, intelligent search engine, and community rating system.",
+    "image": "/images/planificador.png",
+    "badge_es": "Plataforma Web",
+    "badge_en": "Web Platform",
+    "features_es": [
+      "Buscador y filtros en tiempo real",
+      "Diseño enfocado en la experiencia de usuario (UX)",
+      "Panel interactivo y módulos de información",
+      "Adaptabilidad total a cualquier pantalla"
+    ],
+    "features_en": [
+      "Real-time search and smart filters",
+      "User experience-driven layout (UX)",
+      "Interactive dashboard and widgets",
+      "Full mobile and tablet responsiveness"
+    ],
+    "tags": ["Aplicación Web", "Dashboard", "Buscador Inteligente", "UX/UI"],
+    "demo": "https://www.planificadorudg.tech/",
+    "color": "from-zinc-900/30 to-zinc-800/20",
+    "accentColor": "#52525b"
+  },
+  {
+    "id": "carreras-cucei",
+    "category": "corporate",
+    "category_name_es": "Sitio Corporativo / Institucional",
+    "category_name_en": "Corporate & Institutional",
+    "title_es": "Portal Informativo & Catálogo Institucional",
+    "title_en": "Academic & Corporate Information Portal",
+    "desc_es": "Sitio web corporativo estructurado para presentar programas, servicios, preguntas frecuentes y captar prospectos con claridad.",
+    "desc_en": "Structured corporate website to showcase programs, service offerings, FAQs, and generate qualified leads clearly.",
+    "image": "/images/carreras.png",
+    "badge_es": "Portal Institucional",
+    "badge_en": "Institutional",
+    "features_es": [
+      "Estructura clara de navegación multinivel",
+      "Sección de preguntas frecuentes (FAQ) y contacto",
+      "Optimización SEO para posicionamiento en Google",
+      "Diseño limpio y profesional"
+    ],
+    "features_en": [
+      "Clear hierarchical navigation",
+      "Interactive FAQ and contact touchpoints",
+      "Built-in SEO architecture for Google ranking",
+      "Clean, credible corporate identity"
+    ],
+    "tags": ["Corporativo", "Institucional", "SEO Optimizado", "Catálogo"],
+    "demo": "https://carreras.diferente.page/",
+    "color": "from-zinc-900/30 to-zinc-800/20",
+    "accentColor": "#71717a"
+  }
+]

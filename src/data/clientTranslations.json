@@ -1,0 +1,242 @@
+{
+  "es": {
+    "nav": {
+      "inicio": "Inicio",
+      "disenos": "Proyectos",
+      "servicios": "Servicios",
+      "proceso": "Metodología",
+      "contacto": "Contacto"
+    },
+    "hero": {
+      "badge": "Desarrollo & Diseño Web",
+      "title_highlight": "Sitios web profesionales",
+      "title_rest": "diseñados para generar resultados.",
+      "subtitle": "Diseño y desarrollo plataformas web, tiendas en línea y sitios corporativos a la medida. Estructuras sólidas, carga rápida y experiencia de usuario enfocada en conversión.",
+      "btn_showcase": "Ver proyectos",
+      "btn_quote": "Solicitar cotización",
+      "stats": [
+        { "value": "100%", "label": "Diseño Responsivo" },
+        { "value": "< 1s", "label": "Tiempo de Carga" },
+        { "value": "24/7", "label": "Disponibilidad Web" }
+      ]
+    },
+    "showcase": {
+      "badge": "Portafolio de Diseños",
+      "title": "Proyectos y Muestras Web",
+      "subtitle": "Explora diferentes tipos de soluciones web desarrolladas con estándares modernos de diseño e ingeniería.",
+      "filter_all": "Todos los Proyectos",
+      "filter_ecommerce": "Comercio Electrónico",
+      "filter_landing": "Landing Pages",
+      "filter_corporate": "Sitios Corporativos",
+      "filter_platform": "Plataformas Web",
+      "btn_live_demo": "Visitar sitio web",
+      "btn_request_similar": "Solicitar propuesta similar",
+      "features_label": "Especificaciones clave:"
+    },
+    "services": {
+      "badge": "Propuesta de Valor",
+      "title": "Estándares técnicos y de diseño",
+      "subtitle": "Cada proyecto se construye con arquitectura moderna para asegurar velocidad, seguridad y visibilidad en motores de búsqueda.",
+      "items": [
+        {
+          "icon": "smartphone",
+          "title": "Adaptabilidad Total (Responsive)",
+          "description": "Interfaces optimizadas para una visualización y navegación impecables en dispositivos móviles, tablets y computadoras de escritorio."
+        },
+        {
+          "icon": "zap",
+          "title": "Rendimiento y Alta Velocidad",
+          "description": "Optimización de assets y código para tiempos de carga inferiores a un segundo, mejorando la retención de usuarios."
+        },
+        {
+          "icon": "message-circle",
+          "title": "Canales de Contacto Integrados",
+          "description": "Implementación de enlaces directos a WhatsApp, formularios estructurados y seguimiento de leads para tu equipo."
+        },
+        {
+          "icon": "search",
+          "title": "Optimización para Motores de Búsqueda",
+          "description": "Buenas prácticas de SEO técnico, estructura semántica y metadatos para facilitar la indexación en Google."
+        },
+        {
+          "icon": "credit-card",
+          "title": "Integración de Pasarelas de Pago",
+          "description": "Configuración de plataformas de cobro seguro como Mercado Pago, Stripe o PayPal para transacciones confiables."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Seguridad y Certificados SSL",
+          "description": "Implementación de certificados de seguridad HTTPS y arquitectura confiable para la protección de datos."
+        }
+      ]
+    },
+    "process": {
+      "badge": "Metodología",
+      "title": "Proceso estructurado de desarrollo",
+      "subtitle": "Un flujo de trabajo transparente y por etapas para garantizar la entrega puntual y los requerimientos acordados.",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Levantamiento de Requerimientos",
+          "description": "Análisis del modelo de negocio, definición de objetivos comerciales y alcance técnico del proyecto."
+        },
+        {
+          "step": "02",
+          "title": "Arquitectura y Diseño Visual",
+          "description": "Estructuración del mapa de navegación, jerarquía de contenido y definición de la línea gráfica."
+        },
+        {
+          "step": "03",
+          "title": "Desarrollo e Integraciones",
+          "description": "Programación frontend/backend con estándares modernos, pruebas de compatibilidad y revisiones periódicas."
+        },
+        {
+          "step": "04",
+          "title": "Despliegue y Puesta en Marcha",
+          "description": "Configuración de dominio, hosting, pruebas finales de rendimiento y entrega formal del sitio listo para operar."
+        }
+      ]
+    },
+    "contact": {
+      "badge": "Contacto Directo",
+      "title": "Iniciemos tu proyecto web",
+      "subtitle": "Escríbeme para evaluar los requerimientos de tu negocio y presentarte una propuesta formal.",
+      "whatsapp_btn": "Contactar por WhatsApp",
+      "whatsapp_msg": "Hola Moisés, me gustaría solicitar una cotización para el desarrollo de un sitio web.",
+      "email_btn": "Enviar correo electrónico",
+      "direct_email": "moisesibanez17@gmail.com",
+      "form_name": "Nombre completo",
+      "form_email": "Correo electrónico",
+      "form_type": "Tipo de solución requerida",
+      "form_types": [
+        "Sitio Web Corporativo / Institucional",
+        "Tienda en Línea / Comercio Electrónico",
+        "Landing Page / Página de Captura",
+        "Plataforma o Aplicación Web a Medida",
+        "Rediseño / Optimización de Sitio Existente"
+      ],
+      "form_message": "Describe brevemente los objetivos y características del proyecto...",
+      "form_send": "Enviar mensaje"
+    }
+  },
+  "en": {
+    "nav": {
+      "inicio": "Home",
+      "disenos": "Projects",
+      "servicios": "Services",
+      "proceso": "Methodology",
+      "contacto": "Contact"
+    },
+    "hero": {
+      "badge": "Web Development & Design",
+      "title_highlight": "Professional websites",
+      "title_rest": "crafted to drive business results.",
+      "subtitle": "I design and develop custom web platforms, e-commerce stores, and corporate websites. Built on solid foundations, high performance, and user-centric conversion design.",
+      "btn_showcase": "View projects",
+      "btn_quote": "Request a quote",
+      "stats": [
+        { "value": "100%", "label": "Responsive Layout" },
+        { "value": "< 1s", "label": "Load Time" },
+        { "value": "24/7", "label": "Web Availability" }
+      ]
+    },
+    "showcase": {
+      "badge": "Design Portfolio",
+      "title": "Featured Web Projects",
+      "subtitle": "Explore various web solutions built with modern engineering and design standards.",
+      "filter_all": "All Projects",
+      "filter_ecommerce": "E-Commerce",
+      "filter_landing": "Landing Pages",
+      "filter_corporate": "Corporate Websites",
+      "filter_platform": "Web Platforms",
+      "btn_live_demo": "Visit live website",
+      "btn_request_similar": "Request a similar proposal",
+      "features_label": "Key specifications:"
+    },
+    "services": {
+      "badge": "Value Proposition",
+      "title": "Technical and design standards",
+      "subtitle": "Every project is engineered with modern architecture to ensure speed, security, and search visibility.",
+      "items": [
+        {
+          "icon": "smartphone",
+          "title": "Full Mobile Responsiveness",
+          "description": "Interfaces optimized for seamless viewing and interaction across smartphones, tablets, and desktops."
+        },
+        {
+          "icon": "zap",
+          "title": "High-Speed Performance",
+          "description": "Asset and code optimization targeting sub-second load times to maximize user retention."
+        },
+        {
+          "icon": "message-circle",
+          "title": "Integrated Contact Channels",
+          "description": "Direct WhatsApp integration, structured contact forms, and lead tracking for your team."
+        },
+        {
+          "icon": "search",
+          "title": "Search Engine Optimization (SEO)",
+          "description": "Technical SEO best practices, semantic markup, and metadata to assist Google indexing."
+        },
+        {
+          "icon": "credit-card",
+          "title": "Payment Gateway Integration",
+          "description": "Secure transaction setup using platforms like Stripe, PayPal, or Mercado Pago."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Security & SSL Encryption",
+          "description": "HTTPS security certificates and hardened architecture to safeguard user data."
+        }
+      ]
+    },
+    "process": {
+      "badge": "Methodology",
+      "title": "Structured development process",
+      "subtitle": "A transparent, phased workflow designed to ensure on-time delivery and alignment with project specifications.",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Requirements Gathering",
+          "description": "Analyzing your business model, defining commercial objectives, and scoping technical requirements."
+        },
+        {
+          "step": "02",
+          "title": "Architecture & Visual Design",
+          "description": "Structuring sitemaps, content hierarchy, and defining the brand visual direction."
+        },
+        {
+          "step": "03",
+          "title": "Development & Integration",
+          "description": "Frontend and backend development with modern standards, cross-device testing, and milestone reviews."
+        },
+        {
+          "step": "04",
+          "title": "Deployment & Delivery",
+          "description": "Domain, hosting configuration, final performance audits, and formal handover ready for launch."
+        }
+      ]
+    },
+    "contact": {
+      "badge": "Direct Contact",
+      "title": "Let's discuss your project",
+      "subtitle": "Reach out to evaluate your business requirements and receive a formal technical proposal.",
+      "whatsapp_btn": "Contact via WhatsApp",
+      "whatsapp_msg": "Hi Moisés, I would like to request a proposal for a website development project.",
+      "email_btn": "Send an email",
+      "direct_email": "moisesibanez17@gmail.com",
+      "form_name": "Full name",
+      "form_email": "Email address",
+      "form_type": "Required solution type",
+      "form_types": [
+        "Corporate / Institutional Website",
+        "E-Commerce / Online Store",
+        "Landing Page / Lead Generation",
+        "Custom Web Platform or Application",
+        "Redesign / Website Optimization"
+      ],
+      "form_message": "Briefly describe the goals and requirements of the project...",
+      "form_send": "Send message"
+    }
+  }
+}

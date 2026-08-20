@@ -1,43 +1,41 @@
-# Astro Starter Kit: Minimal
+# Portafolio Web - Moisés Ibáñez
 
-```sh
-npm create astro@latest -- --template minimal
-```
+Sitio web y portafolios desarrollados con [Astro](https://astro.build), [React](https://react.dev), [Tailwind CSS](https://tailwindcss.com) y [Framer Motion](https://www.framer.com/motion/).
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+El repositorio contiene **dos portafolios diferenciados por ruta**:
 
-## 🚀 Project Structure
+1. **Portafolio para Clientes (`/` y `/en`)**:
+   - `portafolio.moisesibanez.me/`
+   - Orientado a la captación de clientes y venta de servicios de desarrollo y diseño web.
+   - Catálogo interactivo de muestras y diseños web (E-commerce, Landing pages, Sitios Corporativos, Plataformas).
+   - Beneficios, proceso paso a paso y cotizador directo con WhatsApp y correo.
 
-Inside of your Astro project, you'll see the following folders and files:
+2. **Portafolio de Desarrollador (`/dev` y `/en/dev`)**:
+   - `portafolio.moisesibanez.me/dev`
+   - Orientado a perfil técnico e ingeniería de software (proyectos técnicos, experiencia laboral, CV descargable, stack tecnológico y contacto).
+
+---
+
+## 🚀 Estructura de Rutas
 
 ```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+src/pages/
+├── index.astro        # Portafolio Clientes (ES) -> /
+├── en/
+│   ├── index.astro    # Portafolio Clientes (EN) -> /en
+│   └── dev.astro      # Portafolio Desarrollador (EN) -> /en/dev
+├── dev/
+│   ├── index.astro    # Portafolio Desarrollador (ES) -> /dev
+│   └── en.astro       # Portafolio Desarrollador (EN) -> /dev/en
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+---
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## 🧞 Comandos
 
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+| Comando | Acción |
+| :--- | :--- |
+| `npm install` | Instala las dependencias del proyecto |
+| `npm run dev` | Inicia el servidor de desarrollo local en `http://localhost:4321` |
+| `npm run build` | Compila el sitio estático para producción en `./dist/` |
+| `npm run preview` | Previsualiza el build de producción localmente |
